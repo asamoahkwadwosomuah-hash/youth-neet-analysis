@@ -1,0 +1,145 @@
+quarter,region,locality,neet_count,youth_population,neet_rate_pct
+Q1,Western,Total,154272,721326,21.4
+Q1,Western,Urban,94594,369682,25.6
+Q1,Western,Rural,59677,351645,17.0
+Q1,Central,Total,216051,914303,23.6
+Q1,Central,Urban,145827,549889,26.5
+Q1,Central,Rural,70224,364414,19.3
+Q1,Greater Accra,Total,601101,1905056,31.6
+Q1,Greater Accra,Urban,560477,1748349,32.1
+Q1,Greater Accra,Rural,40624,156707,25.9
+Q1,Volta,Total,135663,513777,26.4
+Q1,Volta,Urban,68201,231813,29.4
+Q1,Volta,Rural,67462,281964,23.9
+Q1,Eastern,Total,251699,975455,25.8
+Q1,Eastern,Urban,120647,495010,24.4
+Q1,Eastern,Rural,131052,480445,27.3
+Q1,Ashanti,Total,518576,1860905,27.9
+Q1,Ashanti,Urban,319861,1166168,27.4
+Q1,Ashanti,Rural,198715,694737,28.6
+Q1,Western North,Total,83454,320138,26.1
+Q1,Western North,Urban,28360,99501,28.5
+Q1,Western North,Rural,55094,220637,25.0
+Q1,Ahafo,Total,45333,193375,23.4
+Q1,Ahafo,Urban,26393,94860,27.8
+Q1,Ahafo,Rural,18940,98514,19.2
+Q1,Bono,Total,102045,413024,24.7
+Q1,Bono,Urban,70227,253293,27.7
+Q1,Bono,Rural,31818,159731,19.9
+Q1,Bono East,Total,74278,413557,18.0
+Q1,Bono East,Urban,56147,227283,24.7
+Q1,Bono East,Rural,18131,186274,9.7
+Q1,Oti,Total,41508,249146,16.7
+Q1,Oti,Urban,15615,83382,18.7
+Q1,Oti,Rural,25893,165764,15.6
+Q1,Northern,Total,211474,805528,26.3
+Q1,Northern,Urban,94527,378756,25.0
+Q1,Northern,Rural,116947,426772,27.4
+Q1,Savannah,Total,71884,215781,33.3
+Q1,Savannah,Urban,24145,69373,34.8
+Q1,Savannah,Rural,47739,146408,32.6
+Q1,North East,Total,50713,223926,22.6
+Q1,North East,Urban,19264,78009,24.7
+Q1,North East,Rural,31449,145917,21.6
+Q1,Upper East,Total,107963,460202,23.5
+Q1,Upper East,Urban,23655,114819,20.6
+Q1,Upper East,Rural,84308,345383,24.4
+Q1,Upper West,Total,68579,297514,23.1
+Q1,Upper West,Urban,15603,78133,20.0
+Q1,Upper West,Rural,52976,219381,24.1
+Q2,Western,Total,150461,736580,20.4
+Q2,Western,Urban,67428,379878,17.7
+Q2,Western,Rural,83033,356702,23.3
+Q2,Central,Total,211463,921361,23.0
+Q2,Central,Urban,123592,551206,22.4
+Q2,Central,Rural,87871,370155,23.7
+Q2,Greater Accra,Total,552871,1913426,28.9
+Q2,Greater Accra,Urban,501592,1756778,28.6
+Q2,Greater Accra,Rural,51279,156647,32.7
+Q2,Volta,Total,130637,520419,25.1
+Q2,Volta,Urban,62072,235106,26.4
+Q2,Volta,Rural,68565,285313,24.0
+Q2,Eastern,Total,253149,993063,25.5
+Q2,Eastern,Urban,114312,502210,22.8
+Q2,Eastern,Rural,138837,490853,28.3
+Q2,Ashanti,Total,464763,1871869,24.8
+Q2,Ashanti,Urban,312277,1168133,26.7
+Q2,Ashanti,Rural,152486,703736,21.7
+Q2,Western North,Total,64292,323747,19.9
+Q2,Western North,Urban,19103,100385,19.0
+Q2,Western North,Rural,45189,223362,20.2
+Q2,Ahafo,Total,42456,197154,21.5
+Q2,Ahafo,Urban,22462,95894,23.4
+Q2,Ahafo,Rural,19994,101260,19.7
+Q2,Bono,Total,93192,415825,22.4
+Q2,Bono,Urban,59382,254051,23.4
+Q2,Bono,Rural,33810,161774,20.9
+Q2,Bono East,Total,68728,416697,16.5
+Q2,Bono East,Urban,39908,229229,17.4
+Q2,Bono East,Rural,28821,187468,15.4
+Q2,Oti,Total,46860,252597,18.6
+Q2,Oti,Urban,16094,82111,19.6
+Q2,Oti,Rural,30766,170486,18.0
+Q2,Northern,Total,194551,812720,23.9
+Q2,Northern,Urban,107183,379781,28.2
+Q2,Northern,Rural,87368,432939,20.2
+Q2,Savannah,Total,59289,221992,26.7
+Q2,Savannah,Urban,20790,72268,28.8
+Q2,Savannah,Rural,38499,149723,25.7
+Q2,North East,Total,58727,226129,26.0
+Q2,North East,Urban,20419,78951,25.9
+Q2,North East,Rural,38308,147178,26.0
+Q2,Upper East,Total,107862,468120,23.0
+Q2,Upper East,Urban,25863,114584,22.6
+Q2,Upper East,Rural,81999,353537,23.2
+Q2,Upper West,Total,64434,299269,21.5
+Q2,Upper West,Urban,10938,78081,14.0
+Q2,Upper West,Rural,53496,221188,24.2
+Q3,Western,Total,156273,729095,21.4
+Q3,Western,Urban,74831,371248,20.2
+Q3,Western,Rural,81442,357847,22.8
+Q3,Central,Total,208040,937227,22.2
+Q3,Central,Urban,126989,563038,22.6
+Q3,Central,Rural,81051,374188,21.7
+Q3,Greater Accra,Total,555025,1890892,29.4
+Q3,Greater Accra,Urban,507983,1732039,29.3
+Q3,Greater Accra,Rural,47041,158854,29.6
+Q3,Volta,Total,126412,532209,23.8
+Q3,Volta,Urban,65278,242168,27.0
+Q3,Volta,Rural,61134,290041,21.1
+Q3,Eastern,Total,207879,988294,21.0
+Q3,Eastern,Urban,89868,493262,18.2
+Q3,Eastern,Rural,118012,495032,23.8
+Q3,Ashanti,Total,468906,1865732,25.1
+Q3,Ashanti,Urban,285772,1167842,24.5
+Q3,Ashanti,Rural,183133,697890,26.2
+Q3,Western North,Total,76829,326713,23.5
+Q3,Western North,Urban,23743,101345,23.4
+Q3,Western North,Rural,53086,225369,23.6
+Q3,Ahafo,Total,41931,197290,21.3
+Q3,Ahafo,Urban,26462,97346,27.2
+Q3,Ahafo,Rural,15469,99944,15.5
+Q3,Bono,Total,84114,414306,20.3
+Q3,Bono,Urban,54323,255181,21.3
+Q3,Bono,Rural,29791,159124,18.7
+Q3,Bono East,Total,68956,418838,16.5
+Q3,Bono East,Urban,46906,232781,20.2
+Q3,Bono East,Rural,22050,186057,11.9
+Q3,Oti,Total,46500,253998,18.3
+Q3,Oti,Urban,19328,83386,23.2
+Q3,Oti,Rural,27172,170613,15.9
+Q3,Northern,Total,179487,818631,21.9
+Q3,Northern,Urban,98082,383260,25.6
+Q3,Northern,Rural,81404,435371,18.7
+Q3,Savannah,Total,62618,225479,27.8
+Q3,Savannah,Urban,18087,70718,25.6
+Q3,Savannah,Rural,44532,154760,28.8
+Q3,North East,Total,55931,230506,24.3
+Q3,North East,Urban,20174,79105,25.5
+Q3,North East,Rural,35757,151401,23.6
+Q3,Upper East,Total,114214,471742,24.2
+Q3,Upper East,Urban,19444,116504,16.7
+Q3,Upper East,Rural,94771,355238,26.7
+Q3,Upper West,Total,65311,309212,21.1
+Q3,Upper West,Urban,13762,80750,17.0
+Q3,Upper West,Rural,51549,228462,22.6
